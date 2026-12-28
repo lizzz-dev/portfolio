@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://portfolio-liz-2587.vercel.app">
-    <img src="./docs/assets/banner.svg" alt="Leeza Nawaz — Full-Stack AI Developer Portfolio" width="100%" />
+    <img src="./docs/assets/masthead.svg" alt="Leeza Nawaz — Full-Stack AI Developer Portfolio" width="100%" />
   </a>
 
   <br />
