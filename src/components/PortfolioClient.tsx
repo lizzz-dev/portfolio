@@ -11,6 +11,8 @@ import { WorkShowcase } from "./WorkShowcase";
 import { AboutSection } from "./AboutSection";
 import { StackLedger } from "./StackLedger";
 import { CredentialsLedger } from "./CredentialsLedger";
+import { CursorWavesCanvas } from "./CursorWavesCanvas";
+import { PaperBurnTransition } from "./PaperBurnTransition";
 import { ContactSection } from "./ContactSection";
 import { Footer } from "./Footer";
 
@@ -47,6 +49,7 @@ export function PortfolioClient({ framePaths }: PortfolioClientProps) {
         hasFrames={framePaths.length > 0}
       />
       <CustomCursor />
+      <CursorWavesCanvas />
       <Navbar />
 
       <main className="min-h-screen w-full bg-paper text-espresso">
@@ -60,6 +63,7 @@ export function PortfolioClient({ framePaths }: PortfolioClientProps) {
         <AboutSection />
         <StackLedger />
         <CredentialsLedger />
+        <PaperBurnTransition />
         <ContactSection />
       </main>
 

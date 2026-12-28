@@ -32,7 +32,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://leeza-nawaz.vercel.app"),
+  metadataBase: new URL("https://portfolio-liz-2587.vercel.app"),
   title: "Leeza Nawaz — Full-Stack AI Developer",
   description:
     "Full-stack web apps and applied AI tools — from U.S. FDA export compliance to vision-based ingredient auditing. 7th-semester BS IT student & Pak Angels Cohort 11 Top Performer based in Sialkot, Pakistan.",
