@@ -1,0 +1,16 @@
+name: Design or Feature Suggestion
+description: Propose a visual refinement, shader tweak, or content update.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the improvement and where it belongs in the portfolio.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why does it help?
+      description: Share visual, usability, or performance context.

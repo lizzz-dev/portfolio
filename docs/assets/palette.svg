@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Warm editorial color palette: Paper, Linen, Espresso, Coffee, Rule, Umber">
+  <rect width="1200" height="132" fill="#FFFFFF" fill-opacity="0"/>
+
+  <!-- Paper -->
+  <rect x="0" y="0" width="192" height="80" fill="#F5F0E8" stroke="#C9BCAA" stroke-width="1"/>
+  <text x="0" y="102" font-family="Georgia, serif" font-size="14" fill="#211712">Paper</text>
+  <text x="0" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5A4D44">#F5F0E8 · Canvas</text>
+
+  <!-- Linen -->
+  <rect x="201" y="0" width="192" height="80" fill="#EBE3D6" stroke="#C9BCAA" stroke-width="1"/>
+  <text x="201" y="102" font-family="Georgia, serif" font-size="14" fill="#211712">Linen</text>
+  <text x="201" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5A4D44">#EBE3D6 · Surface</text>
+
+  <!-- Espresso -->
+  <rect x="402" y="0" width="192" height="80" fill="#211712"/>
+  <text x="402" y="102" font-family="Georgia, serif" font-size="14" fill="#211712">Espresso</text>
+  <text x="402" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5A4D44">#211712 · Ink &amp; Cover</text>
+
+  <!-- Coffee -->
+  <rect x="603" y="0" width="192" height="80" fill="#5A4D44"/>
+  <text x="603" y="102" font-family="Georgia, serif" font-size="14" fill="#211712">Coffee</text>
+  <text x="603" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5A4D44">#5A4D44 · Muted</text>
+
+  <!-- Rule -->
+  <rect x="804" y="0" width="192" height="80" fill="#C9BCAA"/>
+  <text x="804" y="102" font-family="Georgia, serif" font-size="14" fill="#211712">Rule</text>
+  <text x="804" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5A4D44">#C9BCAA · Hairlines</text>
+
+  <!-- Umber -->
+  <rect x="1005" y="0" width="195" height="80" fill="#6E3B2B"/>
+  <text x="1005" y="102" font-family="Georgia, serif" font-size="14" fill="#211712">Umber</text>
+  <text x="1005" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5A4D44">#6E3B2B · Accent</text>
+</svg>
